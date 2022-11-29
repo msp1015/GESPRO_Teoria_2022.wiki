@@ -1,6 +1,6 @@
 # Bienvenido a la wiki de GESPRO_Teoría_2022!
 ## Apuestas deportivas
-`<br>`
+
 En esta wiki se realizará una introducción a nuestro proyecto.
 Este proyecto va a consistir en el diseño de una aplicación de apuestas deportivas. 
 * Para poder utilizar esta aplicación se tienen que cumplir una serie de [requisitos](https://github.com/MarioSanzP/GESPRO_Teoria_2022#requisitos). 
