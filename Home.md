@@ -1,6 +1,7 @@
 # Bienvenido a la wiki de GESPRO_Teoría_2022!
 ## Apuestas deportivas
-<img src="https://www.pngkit.com/png/detail/297-2976424_deportes-png-deporte.png" alt="Deportes Png - Deporte@pngkit.com">
+![297-2976424_deportes-png-deporte](https://user-images.githubusercontent.com/117651253/204561235-4eeb0bd5-7519-4727-8eec-78c52e2f6565.png)
+
 ### Introducción
 Este proyecto va a consistir en el diseño de una aplicación de apuestas deportivas. 
 * Para poder utilizar esta aplicación se tienen que cumplir una serie de [requisitos](https://github.com/MarioSanzP/GESPRO_Teoria_2022#requisitos). 
