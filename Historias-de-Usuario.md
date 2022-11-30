@@ -27,3 +27,17 @@
 |Estimación                  | 6 dias              | 
 |Valor                       | 60                  |
 | Condiciones de satisfacción|- Se muestran los vlores de ganancias y perdidas <br> - Poder hacer un seguiento completo e este historial|
+
+|ID: 5                       |     Ingresar Dinero           |
+|----------------------------|---------------------|
+|Descripción                 | Se desea ingresar dinero para poder realizar las apuestas|
+|Estimación                  | 4 dias              | 
+|Valor                       | 90                  |
+| Condiciones de satisfacción|- Que se pueda realizar el ingreso de manera segura <br> - Que los datos que se aportan sean los correctos|
+
+|ID: 6                       |     Introducción del importe           |
+|----------------------------|---------------------|
+|Descripción                 | Se desea poder seleccionar el importe deseado por el usuario a la hora de realizar la apuesta|
+|Estimación                  | 2 dias              | 
+|Valor                       | 75                  |
+| Condiciones de satisfacción|- Que se mande un mensaje de confirmación para acordar el importe introducido <br> - Que tengas el suficiente dinero en tu cuenta para poder apostar el importe deseado.|
