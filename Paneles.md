@@ -11,6 +11,8 @@ En esta página de la wiki podremos ver los paneles de los tableros que hemos us
 
 ## Tablero 3
 
+<!-- Para meter una imagen, arrastraz la imagen aquí dentro -->
 
 ## Tabero 4
 
+<!-- Para meter una imagen, arrastraz la imagen aquí dentro -->
